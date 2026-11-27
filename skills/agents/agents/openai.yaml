@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agents"
+  short_description: "Route shell commands, web research and project work"
+  default_prompt: "Use $agents to route this task and verify its result."
