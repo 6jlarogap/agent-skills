@@ -1,0 +1,4 @@
+interface:
+  display_name: "TRIZ"
+  short_description: "Resolve design trade-offs using TRIZ"
+  default_prompt: "Use $triz to find and test a way to resolve this contradiction."

@@ -1,6 +1,8 @@
-# Agents and handover skills for Codex
+# Agents, handover, TRIZ, and Minto Pyramid skills for Codex
 
-The `agents` skill routes work to the designated executor. The `handover` skill defines when to save or resume project context. The installer puts both skills in your user skill directory and adds their full instructions to the global Codex instruction file. It asks Codex to use both skills when starting or resuming a session and preserves the skills’ triggers during the session.
+The `agents` skill routes work to the designated executor. The `handover` skill defines when to save or resume project context. The installer puts all four skills in your user skill directory. It adds the full `agents` and `handover` instructions to the global Codex instruction file, asks Codex to use them when starting or resuming a session, and preserves their triggers during the session.
+
+The `triz` skill is an on-demand guide to resolving design and process tradeoffs. The `minto-pyramid` skill is an on-demand guide to structuring writing with Barbara Minto’s Pyramid Principle.
 
 ## Install
 

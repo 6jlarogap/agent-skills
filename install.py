@@ -10,7 +10,7 @@ from pathlib import Path
 
 
 SOURCE = Path(__file__).resolve().parent / "skills"
-SKILLS = ("agents", "handover")
+SKILLS = ("agents", "handover", "triz", "minto-pyramid")
 BEGIN = b"<!-- BEGIN agent-skills session instructions -->"
 END = b"<!-- END agent-skills session instructions -->"
 
