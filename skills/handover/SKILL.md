@@ -5,7 +5,7 @@ description: Save or resume the canonical project handoff at checkpoints, sessio
 
 # Handover
 
-Use the project's existing canonical Markdown handoff in the brain graph. Resolve its path from the project plan or index. Follow the project's linking and indexing conventions and keep one writer. If the plan also serves as the handoff, update it in place.
+Use one stable Markdown handoff and one writer per independent task. Before writing, verify that the destination is the task's dedicated record or a plan serving as its handoff. If you reached a project or category hub, find or create the task record. For a wiki handoff, apply [moah](../moah/SKILL.md) to link it to its project and sources.
 
 ## Save
 
@@ -16,10 +16,10 @@ Use the project's existing canonical Markdown handoff in the brain graph. Resolv
 
 ## Resume
 
-Read the canonical handoff first. Recheck only mutable state needed for the next action. Check the recorded status of pending external operations. Skip confirmed completed steps. If the outcome is unknown and a retry could duplicate its effects, keep the operation pending. Continue within the granted scope and limits.
+Accept `handover <absolute-path>` or `handover <commit-id>` in a new session. For a path, use the rest of the line verbatim, including spaces. For a full or abbreviated commit ID, resolve it in the handoff repository (`~/projects-wiki` on this host) and identify the task record from the commit's changed paths. Ask for the path if the reference is ambiguous. Read the current task handoff at the resolved path first. If the path is unknown, locate the record from its project using moah. Recheck only mutable state needed for the next action. Check the recorded status of pending external operations. Skip confirmed completed steps. If the outcome is unknown and a retry could duplicate its effects, keep the operation pending. Continue within the granted scope and limits.
 
 ## Commit and report
 
 After updating the handoff, commit only this task's handoff changes in the existing repository. Preserve unrelated staged and working-tree edits, including edits to the same file. Skip unchanged files. If the commit fails, retain the handoff. Never initialize a repository or push without authorization.
 
-Report only the commit hash or error for the commit operation. End the final reply with the handoff path and required user action, or `None`.
+Give the required user action, or `None`, and the next step. End with a clickable Markdown link to the canonical handoff's absolute path and its short, unambiguous commit ID beside it in inline code. The ID can be pasted after `handover` in a new session. For an unchanged handoff, use the last commit for that file. On commit failure, report the error beside the link and give a copyable `handover <absolute-path>` prompt. If the handoff is unavailable, report the blocker.

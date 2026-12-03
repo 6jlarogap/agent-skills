@@ -10,7 +10,7 @@ from pathlib import Path
 
 
 SOURCE = Path(__file__).resolve().parent / "skills"
-SKILLS = ("agents", "handover")
+SKILLS = ("agents", "handover", "moah")
 BEGIN = b"<!-- BEGIN agent-skills session instructions -->"
 END = b"<!-- END agent-skills session instructions -->"
 
@@ -24,7 +24,10 @@ def instruction_block(skill_root):
     agents = instruction_body("agents").replace(
         "(references/session-transfer.md)", f"(<{transfer.as_posix()}>)"
     )
-    handover = instruction_body("handover")
+    moah = skill_root / "moah" / "SKILL.md"
+    handover = instruction_body("handover").replace(
+        "(../moah/SKILL.md)", f"(<{moah.as_posix()}>)"
+    )
     startup = (
         "Use both the `agents` and `handover` skills at the start of every new or resumed "
         "session. Read their installed `SKILL.md` files before proceeding. Follow the phase "

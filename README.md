@@ -1,6 +1,6 @@
-# Agents and handover skills for Codex
+# Agents, handover, and MOAH skills for Codex
 
-The `agents` skill routes work to the designated executor. The `handover` skill defines when to save or resume project context. The installer puts both skills in your user skill directory and adds their full instructions to the global Codex instruction file. It asks Codex to use both skills when starting or resuming a session and preserves the skills’ triggers during the session.
+The `agents` skill routes work to the designated executor. The `handover` skill defines when to save or resume project context. The `moah` skill maintains the wiki view of handoffs. The installer puts all three skills in your user skill directory and embeds the `agents` and `handover` instructions in the global Codex instruction file. Those two skills apply when starting or resuming a session and keep their usual triggers during the session. The embedded handover instructions link to `moah` for wiki maintenance.
 
 ## Install
 
