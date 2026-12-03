@@ -11,7 +11,7 @@ When integrating a fragment, keep its wording and source location with each conf
 
 Record a fact or decision once, on the page that owns it. Link the relevant passage to a stable page or heading and, where needed, the originating source and revision. For private material use a safe locator. Preserve the difference between a proposal, a decision, and a verified result.
 
-Keep the goal, current decisions, open gates, and links to detailed contracts or evidence in the project plan. Keep existing paths and heading targets when splitting it. Link each child plan or part to its parent. Use a direct wikilink from each wiki handoff to its plan or stable section and to the project hub when distinct. Keep per-task inventories out of the hub.
+Keep the goal, current decisions, open gates, and links to detailed contracts or evidence in the project plan. Give each independently used contract its own file. Link directly to it from the plan and wherever else it is needed. Keep existing paths and heading targets when splitting it. Link each child plan or part to its parent. Use a direct wikilink from each wiki handoff to its plan or stable section and to the project hub when distinct. Keep per-task inventories out of the hub.
 
 Find incoming links from current files on demand. In projects-wiki run `python3 scripts/wiki.py backlinks <page>` from the wiki root for exact wikilinks. A name match can also find an unlinked mention. Return only the paths, lines, and excerpts needed for the question. Use an existing index or graph within its documented corpus and revision.
 
