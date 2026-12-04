@@ -10,7 +10,7 @@ Use one stable Markdown handoff and one writer per independent task. Before writ
 ## Save
 
 - Before risky or long-running operations, checkpoint the last verified state and the intended operation. Before transferring ownership or ending any session, save the current state, including completed work.
-- Put the current objective and completion status first. Record verified results, changed artifact paths, checks and outcomes, blockers, pending operations and authorization limits. For pending work, include a non-secret job ID or status path when available.
+- Carry unresolved questions into the first section after the title at every update. Omit this section when all questions are resolved. Follow with the current objective and completion status. Record verified results, changed artifact paths, checks and outcomes, blockers, pending operations and authorization limits. For pending work, include a non-secret job ID or status path when available.
 - Distinguish verified facts from assumptions and proposals. Keep one line per side question with its answer or open status. Omit secrets, transcripts and reasoning.
 - Include a self-contained resume prompt with the required paths and exact next action. If the task is complete, say whether anything remains.
 
