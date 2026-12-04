@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minto Pyramid Principle"
+  short_description: "Build a clear, answer-first argument"
+  default_prompt: "Use $minto-pyramid to turn these notes into a decision memo."

@@ -40,7 +40,11 @@ class InstallerTests(unittest.TestCase):
         self.assertTrue(installed.startswith(original))
         self.assertEqual(override.read_bytes(), b" \r\n")
         self.assertIn(b"every new or resumed session", installed)
-        self.assertIn(install.instruction_body("handover").encode(), installed)
+        moah_link = self.skills / "moah" / "SKILL.md"
+        handover = install.instruction_body("handover").replace(
+            "(../moah/SKILL.md)", f"(<{moah_link.as_posix()}>)"
+        )
+        self.assertIn(handover.encode(), installed)
         self.assertIn(install.instruction_body("agents").replace(
             "(references/session-transfer.md)",
             f"(<{self.skills / 'agents' / 'references' / 'session-transfer.md'}>)",

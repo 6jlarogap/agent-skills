@@ -1,6 +1,8 @@
-# Agents, handover, and MOAH skills for Codex
+# Agents, handover, MOAH, TRIZ, and Minto Pyramid skills for Codex
 
-The `agents` skill routes work to the designated executor. The `handover` skill defines when to save or resume project context. The `moah` skill maintains the wiki view of handoffs. The installer puts all three skills in your user skill directory and embeds the `agents` and `handover` instructions in the global Codex instruction file. Those two skills apply when starting or resuming a session and keep their usual triggers during the session. The embedded handover instructions link to `moah` for wiki maintenance.
+The `agents` skill routes work to the designated executor. The `handover` skill defines when to save or resume project context. The `moah` skill maintains the wiki view of handoffs. The installer puts all five skills in your user skill directory and adds the full `agents` and `handover` instructions to the global Codex instruction file. Those two skills apply when starting or resuming a session and keep their usual triggers during the session. The embedded handover instructions link to `moah` for wiki maintenance.
+
+The `triz` skill is an on-demand guide to resolving design and process tradeoffs. The `minto-pyramid` skill is an on-demand guide to structuring writing with Barbara Minto’s Pyramid Principle.
 
 ## Install
 
